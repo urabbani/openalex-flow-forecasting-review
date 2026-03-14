@@ -1,0 +1,59 @@
+{
+  "total_publications": 3745,
+  "modeling_class_distribution": {
+    "Unclassified": 1622,
+    "Data-Driven/ML": 1298,
+    "Hybrid: ML-Ensemble": 707,
+    "Physical Process-Based": 91,
+    "Hybrid: Physical-ML": 27
+  },
+  "geographic_scale_distribution": {
+    "Unclassified": 2951,
+    "Regional (Basin/Watershed)": 612,
+    "Global/Continental": 112,
+    "Local (Station-specific)": 70
+  },
+  "study_region_distribution": {
+    "Europe": 1115,
+    "Russia": 156,
+    "China": 98,
+    "USA": 94,
+    "India": 69,
+    "Africa": 42,
+    "Middle East": 41,
+    "Canada": 22,
+    "South America": 18,
+    "Southeast Asia": 12
+  },
+  "decade_distribution": {
+    "1828s": 1,
+    "1930s": 1,
+    "1961s": 1,
+    "1969s": 1,
+    "1970s": 1,
+    "1977s": 1,
+    "1982s": 1,
+    "1987s": 1,
+    "1989s": 2,
+    "1990s": 20,
+    "2000s": 277,
+    "2010s": 756,
+    "2020s": 2681,
+    "Unknown": 1
+  },
+  "impact_tier_distribution": {
+    "Low Impact (<10)": 2569,
+    "Some Impact (10+)": 748,
+    "Moderate (50+)": 239,
+    "Cited (100+)": 134,
+    "Highly Cited (200+)": 47,
+    "Landmark (500+)": 8
+  },
+  "year_range": {
+    "earliest": 1828,
+    "latest": 2026
+  },
+  "total_citations": 76392,
+  "average_citations": 20.398397863818424,
+  "median_citations": 2.0
+}
